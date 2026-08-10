@@ -1,0 +1,18 @@
+{
+  "$schema": "/etc/xdg/swaync/configSchema.json",
+  "positionX": "center",
+  "positionY": "top",
+  "control-center-margin-top": 10,
+  "control-center-margin-bottom": 40,
+  "control-center-width": 500,
+  "control-center-height": 400,
+  "timeout": 5,
+  "timeout-low": 3,
+  "fit-to-screen": false,
+  "image-visibility": "always",
+  "hide-on-clear": true,
+  "widgets": [
+    "notifications"
+  ],
+  "widget-config": {}
+}

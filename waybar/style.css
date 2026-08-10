@@ -1,0 +1,144 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans CJK SC", "Font Awesome 6 Free", sans-serif;
+    color: rgb(0, 255, 40);
+    font-size: 12px;
+    text-shadow: 0px 0px 4px;
+    min-height: 0;
+    font-weight: bold;
+}
+
+window#waybar {
+    background: rgba(0, 0, 0, 0.0);
+    color: #ffffff;
+}
+
+#window {
+    font-weight: bold;
+    padding-right: 30px;
+    padding-left: 30px;
+    background-color: alpha(#000000, 0.6);
+    border-radius: 1px 50px 1px 50px;
+    opacity: 0.95;
+}
+
+#workspaces {
+    padding: 0px 5px;
+    padding-bottom: 0px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 3.5 3.5px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    border-radius: 50px 50px 0px 0px;
+    background-color: alpha(#000000, 0.6);
+}
+
+#workspaces button {
+    padding: 0 6px;
+    margin: 0 1.5px;
+    min-width: 30px;
+}
+
+#workspaces button.empty {
+    opacity: 0.5;
+}
+
+#workspaces button:hover {
+    transition: all 500ms ease-out;
+    border-radius: 100px;
+    background: alpha(#003030, 0.9);
+    opacity: 1;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    margin-left: 2px;
+    padding-right: 0px;
+    padding-left: 0px;
+}
+
+#workspaces button.active {
+    transition: all 50ms ease-out;
+    border-radius: 18px;
+    background: rgba(0, 100, 0, 0.6);
+    opacity: 1;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    margin-left: 2px;
+    padding-right: 0px;
+    padding-left: 0px;
+}
+
+#pulseaudio {
+    padding-right: 30px;
+    padding-left: 30px;
+    background-color: alpha(#000000, 0.6);
+    border-radius: 50px 50px 1px 1px;
+    opacity: 0.95;
+}
+
+.modules-center {
+    margin-top: 5px;
+    box-shadow: 0px 0px 5px 0px rgba(0, 150, 50, 0.6);
+    padding-left:  15px;
+    padding-right: 15px;
+    background-color: rgba(40, 40, 40, 0.6);
+    border-radius: 50px 50px 1px 1px;
+    padding: 1 5rem;
+} 
+
+.modules-right {
+    margin-top: 5px;
+    box-shadow: 0px 0px 5px 0px rgba(0, 150, 50, 0.6);
+    padding-left:  30px;
+    background-color: rgba(40, 40, 40, 0.6);
+    border-radius: 50px 1px 1px 1px;
+}
+
+.modules-left {
+    margin-top: 5px;
+    box-shadow: 0px 0px 5px 0px rgba(0, 150, 50, 0.6);
+    padding-right: 30px;
+    background-color: rgba(40, 40, 40, 0.6);
+    border-radius: 1px 50px 1px 1px;
+}
+
+#language {
+    padding-right: 30px;
+    padding-left: 30px;
+    background-color: alpha(#000000, 0.6);
+    border-radius: 1px 1px 50px 50px;
+    opacity: 0.95;
+}
+
+#tray {
+    padding-right: 20px;
+    padding-left:  30px;
+    background-color: alpha(#000000, 0.6);
+    border-radius: 50px 1px 1px 1px;
+    opacity: 0.95;
+}
+
+#network {
+    padding-right: 30px;
+    padding-left: 30px;
+    background-color: alpha(#000000, 0.6);
+    border-radius: 50px 50px 1px 1px;
+    opacity: 0.95;
+}
+
+#bluetooth {
+    padding-right: 30px;
+    padding-left: 30px;
+    background-color: alpha(#000000, 0.6);
+    border-radius: 1px 1px 50px 50px;
+    opacity: 0.95;
+}
+
+#clock {
+    padding-right: 30px;
+    padding-left:  20px;
+    background-color: alpha(#000000, 0.6);
+    border-radius: 1px 50px 1px 1px;
+    opacity: 0.95;
+}

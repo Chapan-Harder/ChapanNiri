@@ -1,0 +1,94 @@
+{
+  "layer": "top",
+  "position": "bottom",
+  "height": 32,
+  "spacing": 4,
+  "margin": 0,
+  "reload_style_on_change": true,
+  "modules-left": [
+    "clock",
+    "niri/window"
+  ],
+  "modules-center": [
+    "niri/workspaces",
+  ],
+  "modules-right": [
+    "network",
+    "bluetooth",
+    "pulseaudio",
+    "niri/language",
+    "tray"
+  ],
+  // --- Network Configuration ---
+  "network": {
+    "format-wifi": "{essid}  ",
+    "format-disconnected": "Disconnected  ",
+    "tooltip-format": "{ifname} via {gwaddr}  ",
+  },
+  // ---------- Bluetooth ----------
+  "bluetooth": {
+    "format": "󰂯 {status}",
+    "format-disabled": "󰂲 Off",
+    "format-connected": "󰂯 On",
+    "tooltip": false
+  },
+  // --- Clock Configuration ---
+  "clock": {
+    "interval": 1,
+    "tooltip": true,
+    "format": "{:%H:%M:%S} 󰞌 ",
+    "tooltip-format": "{:%Y/%m/%d}"
+  },
+  // --- Language Configuration (Hyprland) ---
+  "niri/language": {
+    "format": "{short}",
+  },
+  // Optional: system tray (works on Niri)
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8
+  },
+  // ---------- Workspaces ----------
+  "niri/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      "1": ".",
+      "2": "..",
+      "3": ":.",
+      "4": "::",
+      "5": "::.",
+      "6": ":::",
+      "7": ":::.",
+      "8": "::::",
+      "9": "::::.",
+      "10": ":::::",
+      "11": ":::::."
+    },
+    "persistent-workspaces": {
+      "*": 5, // 5 workspaces by default on every monitor
+      "HDMI-A-1": 5 // but only three on HDMI-A-1
+    }
+  },
+  // ---------- Window title ----------
+  "niri/window": {
+    "format": "  {}",
+    "max-length": 80,
+    "tooltip": false
+  },
+  // ---------- Sound (PulseAudio / PipeWire) ----------
+  "pulseaudio": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "󰝟 Muted",
+    // "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "on-click": "pavucontrol",
+    "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
+    "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%",
+    "format-icons": {
+      "default": [
+        "",
+        "",
+        " "
+      ]
+    },
+  },
+}

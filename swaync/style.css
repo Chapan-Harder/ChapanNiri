@@ -1,0 +1,395 @@
+/* ~/.config/swaync/style.css
+   SwayNC theme matched to your Waybar style
+*/
+
+* {
+    border: none;
+    border-radius: 0;
+    outline: none;
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans CJK SC", "Font Awesome 6 Free", sans-serif;
+    color: rgb(0, 255, 40);
+    font-size: 12px;
+    text-shadow: 0px 0px 4px rgba(0, 255, 40, 0.45);
+    min-height: 0;
+    font-weight: bold;
+}
+
+/* Make the layer-shell window itself transparent so rounded corners look clean */
+window,
+window#control-center,
+window#notification-window,
+.control-center-window,
+.notification-window {
+    background: transparent;
+}
+
+/* Main control center container */
+.control-center,
+#control-center {
+    background-color: rgba(40, 40, 40, 0.6);
+    border-radius: 50px 50px 1px 1px;
+    box-shadow: 0px 0px 5px 0px rgba(0, 150, 50, 0.6);
+    padding: 12px 15px;
+    margin: 0;
+    opacity: 0.95;
+}
+
+/* Notification list */
+.control-center-list,
+#control-center-list {
+    background: transparent;
+    border: none;
+    padding: 2px;
+    margin: 0;
+}
+
+/* Rows in the notification list */
+.notification-row,
+.notification-row:focus,
+.notification-row:selected {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+/* Individual notification card */
+.notification {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 1px 50px 1px 50px;
+    box-shadow: 0px 0px 5px 0px rgba(0, 150, 50, 0.35);
+    padding: 10px 30px;
+    margin: 6px 0;
+    opacity: 0.95;
+    transition: all 200ms ease-out;
+}
+
+.notification-row:first-child .notification {
+    margin-top: 0;
+}
+
+.notification-row:last-child .notification {
+    margin-bottom: 0;
+}
+
+/* Hover / selected notification */
+.notification-row:hover .notification,
+.notification-row:focus .notification,
+.notification-row:selected .notification {
+    background-color: rgba(0, 48, 48, 0.9);
+    box-shadow: 0px 0px 5px 0px rgba(0, 150, 50, 0.6);
+    opacity: 1;
+}
+
+/* Urgency variants */
+.notification.low {
+    opacity: 0.85;
+}
+
+.notification.normal {
+    opacity: 0.95;
+}
+
+.notification.critical {
+    background-color: rgba(30, 0, 0, 0.75);
+    box-shadow: 0px 0px 5px 0px rgba(255, 40, 40, 0.35);
+}
+
+.notification.critical .summary {
+    color: rgb(255, 80, 80);
+    text-shadow: 0px 0px 4px rgba(255, 80, 80, 0.45);
+}
+
+/* Notification text */
+.summary {
+    color: rgb(0, 255, 40);
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.body {
+    color: rgba(0, 255, 40, 0.85);
+    font-weight: normal;
+}
+
+.time {
+    color: rgba(0, 255, 40, 0.65);
+    font-size: 11px;
+}
+
+/* Notification image */
+.image,
+.notification-image {
+    border-radius: 18px;
+    margin-right: 8px;
+}
+
+/* Notification content helpers */
+.notification-content,
+.notification-default-action {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+/* Generic buttons */
+button,
+.button,
+.notification-action,
+.widget-buttons button,
+.widget-title button {
+    background-color: rgba(0, 0, 0, 0.6);
+    background-image: none;
+    border-radius: 18px;
+    color: rgb(0, 255, 40);
+    padding: 4px 12px;
+    margin: 2px;
+    transition: all 150ms ease-out;
+}
+
+button:hover,
+.button:hover,
+.notification-action:hover,
+.widget-buttons button:hover,
+.widget-title button:hover {
+    background-color: rgba(0, 100, 0, 0.6);
+    color: rgb(0, 255, 40);
+}
+
+button:active,
+.button:active,
+.notification-action:active,
+.widget-buttons button:active,
+.widget-title button:active {
+    background-color: rgba(0, 140, 0, 0.7);
+}
+
+/* Close button */
+.close-button,
+button.close,
+.notification .close-button {
+    background-color: rgba(0, 0, 0, 0.6);
+    background-image: none;
+    border-radius: 100px;
+    color: rgb(0, 255, 40);
+    padding: 0px 5px;
+    min-width: 16px;
+    min-height: 16px;
+    margin: 0;
+}
+
+.close-button:hover,
+button.close:hover,
+.notification .close-button:hover {
+    background-color: rgba(0, 100, 0, 0.6);
+}
+
+/* Widget title, if you enable title widget later */
+.widget-title,
+.widget-title label {
+    color: rgb(0, 255, 40);
+    font-weight: bold;
+}
+
+/* Other possible SwayNC widgets */
+.widget-dnd,
+.widget-menubar,
+.widget-buttons {
+    background: transparent;
+}
+
+/* Scrollbar */
+scrollbar {
+    background: transparent;
+    border: none;
+}
+
+scrollbar trough {
+    background: transparent;
+    border: none;
+}
+
+scrollbar slider {
+    background: rgba(0, 100, 0, 0.6);
+    border-radius: 50px;
+    min-width: 6px;
+    min-height: 24px;
+}
+
+scrollbar slider:hover {
+    background: rgba(0, 255, 40, 0.5);
+}
+
+/* ------------------------------------------------------------------
+   Global styles – match Waybar’s base settings
+   ------------------------------------------------------------------ */
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans CJK SC", "Font Awesome 6 Free", sans-serif;
+    color: rgb(0, 255, 40);           /* Waybar’s primary green */
+    font-size: 12px;
+    text-shadow: 0px 0px 4px;         /* green glow (uses currentColor) */
+    min-height: 0;
+    font-weight: bold;
+}
+
+/* ------------------------------------------------------------------
+   Main notification popup & control‑center window
+   ------------------------------------------------------------------ */
+.control-center,
+.notification {
+    background: rgba(0, 0, 0, 0.6);    /* semi‑transparent black, like Waybar modules */
+    border-radius: 20px 20px 50px 50px;  /* playful asymmetric roundness (you can tweak) */
+    box-shadow: 0px 0px 5px 0px rgba(0, 150, 50, 0.6);  /* green glow */
+    opacity: 0.95;
+    padding: 8px 12px;
+}
+
+/* Control‑center specific – bigger popup */
+.control-center {
+    border-radius: 20px 20px 20px 20px; /* more rounded for the main panel */
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.7);    /* slightly darker for contrast */
+}
+
+/* ------------------------------------------------------------------
+   Notification rows and content
+   ------------------------------------------------------------------ */
+.notification-row {
+    margin: 4px 0;
+    background: transparent;          /* let the .notification background show */
+}
+
+.notification-content {
+    padding: 4px 0;
+}
+
+/* Title and body */
+.notification-title {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: rgb(0, 255, 40);
+    text-shadow: 0px 0px 6px rgba(0, 255, 40, 0.4);
+}
+
+.notification-body {
+    color: #bbffbb;                   /* slightly softer green for readability */
+    text-shadow: 0px 0px 2px rgba(0, 200, 50, 0.3);
+}
+
+/* ------------------------------------------------------------------
+   Buttons: actions, clear, close – mimic Waybar workspace hover
+   ------------------------------------------------------------------ */
+.notification-action,
+.close-button,
+.clear-button {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(0, 255, 40, 0.2);
+    border-radius: 50px;              /* pill shape, like workspace buttons */
+    padding: 4px 12px;
+    margin: 2px 4px;
+    transition: all 500ms ease-out;
+    font-weight: bold;
+}
+
+.notification-action:hover,
+.close-button:hover,
+.clear-button:hover {
+    background: rgba(0, 48, 48, 0.9); /* from Waybar #workspaces button:hover */
+    border-radius: 100px;
+    transition: all 500ms ease-out;
+    font-weight: bold;
+}
+
+.close-button {
+    min-width: 24px;
+    padding: 4px;
+    background: rgba(0, 100, 0, 0.3); /* subtle red tint for close */
+}
+
+.close-button:hover {
+    background: rgba(100, 0, 0, 0.3);
+}
+
+.clear-button {
+    background: rgba(0, 40, 0, 0.3);
+}
+
+.clear-button:hover {
+    background: rgba(0, 80, 0, 0.6);
+}
+
+/* ------------------------------------------------------------------
+   The "default action" area (click on notification)
+   ------------------------------------------------------------------ */
+.notification-default-action {
+    background: transparent;
+    border-radius: 50px 1px 50px 1px; /* match .notification */
+    padding: 0;                      /* let content padding handle it */
+}
+
+/* ------------------------------------------------------------------
+   Control‑center placeholder (when no notifications)
+   ------------------------------------------------------------------ */
+.control-center-list-placeholder {
+    background: transparent;
+    color: rgba(0, 255, 40, 0.4);
+    font-style: italic;
+    text-shadow: none;
+}
+
+/* ------------------------------------------------------------------
+   Optional: adjust scrollbar to fit the theme
+   ------------------------------------------------------------------ */
+.control-center-list scrollbar {
+    background: transparent;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.control-center-list scrollbar slider {
+    background: rgba(0, 255, 40, 0.3);
+    border-radius: 10px;
+}
+
+/* ------------------------------------------------------------------
+   Make sure the control‑center and notification panels have
+   the same glow as your Waybar modules
+   ------------------------------------------------------------------ */
+.control-center {
+    border-radius: 50px 20px 50px 20px;   /* Matches your Waybar modules */
+    padding: 12px 20px;
+    background: rgba(0, 0, 0, 0.7);     /* Slightly darker for readability */
+    box-shadow: 0px 0px 15px 0px rgba(0, 150, 50, 0.6);
+    border: 1px solid rgba(0, 255, 40, 0.1);
+}
+
+/* ------------------------------------------------------------------
+   Fix gray background in the notification scroll area
+   ------------------------------------------------------------------ */
+
+/* The scrolled window and viewport that wrap the list */
+.control-center scrolledwindow,
+.control-center viewport,
+.control-center list,
+.control-center row,
+.control-center frame {
+    background: transparent;
+    background-color: transparent;
+}
+
+/* Make sure notification rows don't pick up GTK default row backgrounds */
+.notification-row,
+.notification-row:focus,
+.notification-row:selected,
+.notification-row:hover,
+.notification-row:active {
+    background: transparent;
+    background-color: transparent;
+}
+
+/* If there's a notification-group wrapper */
+.notification-group,
+.notification-group list,
+.notification-group row {
+    background: transparent;
+}
