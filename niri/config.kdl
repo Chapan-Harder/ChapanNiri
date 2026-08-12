@@ -1,14 +1,15 @@
 spawn-at-startup "/usr/bin/lxqt-policykit-agent"
 spawn-at-startup "/usr/lib/xdg-desktop-portal-gnome"
 spawn-at-startup "/usr/lib/xdg-desktop-portal-gtk"
-// spawn-at-startup "swww-daemon"
+spawn-at-startup "awww-daemon"
+spawn-at-startup "awww-daemon -n overlay"
 spawn-at-startup "xwayland-satellite"
 spawn-at-startup "waybar"
 spawn-at-startup "swaync"
 spawn-at-startup "pipewire"
 spawn-at-startup "/usr/libexec/gvfsd"
 spawn-at-startup "/usr/libexec/gvfsd-mtp"
-spawn-at-startup "swaybg" "-i" "/home/mohsenheidari/Pictures/Background_Pictures/MakeBG-CHH-Dark.png" "-m" "fill"
+// spawn-at-startup "swaybg" "-i" "/home/mohsenheidari/Pictures/Background_Pictures/Cheshme-01.png" "-m" "fill"
 
 workspace "1"
 // workspace "2"
@@ -91,13 +92,25 @@ output "eDP-1" {
     position x=1280 y=0
 }
 
-spawn-at-startup "swaybg" "-i" "/home/mohsenheidari/Pictures/Background_Pictures/MakeBG-CHH-Dark.png" "-m" "fill"
+// --------------------------------------------------------------------------
+// 1- set wallpaper image -----> awww img /path to your image
+// 2- set overview image ------> awww img -n overlay /path to your image
+// --------------------------------------------------------------------------
 
+// Main desktop wallpaper
 layer-rule {
     match namespace="^wallpaper$"
     match namespace="^desktop$"
     match namespace="^desktop-icons$"
+    // match namespace="^awww-daemonoverlay$"
     // place-within-backdrop true
+}
+
+// Overview-specific background image
+layer-rule {
+    match namespace="^overview-wallpaper$"
+    match namespace="^awww-daemonoverlay$"
+    place-within-backdrop true
 }
 
 layout {
