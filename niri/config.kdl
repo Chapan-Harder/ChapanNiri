@@ -144,7 +144,7 @@ layout {
     }
 
     border {
-         width 3
+        width 3
         active-gradient from="#ee7c78" to="#ea76cb" angle=45 in="oklch longer hue"
         inactive-color "#2e3440"
         // active-color "#cba6f7"
@@ -195,7 +195,19 @@ switch-events {
 window-rule {
     geometry-corner-radius 8
     clip-to-geometry true
-    opacity 0.95
+    opacity 0.90
+    background-effect {
+        xray true
+        blur true
+        noise 0.3
+        saturation 3
+    }
+}
+
+window-rule {
+    match is-floating=true
+
+    baba-is-float true
 }
 
 window-rule {
@@ -370,4 +382,84 @@ binds {
     Alt+Print { screenshot-window; }
 }
 
+animations {
+    // Uncomment to turn off all animations.
+    // You can also put "off" into each individual animation to disable it.
+    // off
 
+    // Slow down all animations by this factor. Values below 1 speed them up instead.
+    // slowdown 3.0
+
+    // Individual animations.
+
+    workspace-switch {
+        spring damping-ratio=0.8 stiffness=500 epsilon=0.0001
+    }
+
+    window-open {
+        duration-ms 500
+        curve "ease-out-expo"
+    }
+
+    window-close {
+        duration-ms 500
+        curve "ease-out-quad"
+    }
+
+    horizontal-view-movement {
+        spring damping-ratio=1.0 stiffness=800 epsilon=0.0001
+    }
+
+    window-movement {
+        spring damping-ratio=0.6 stiffness=500 epsilon=0.0001
+    }
+
+    window-resize {
+        spring damping-ratio=1.0 stiffness=800 epsilon=0.0001
+    }
+
+    config-notification-open-close {
+        spring damping-ratio=0.6 stiffness=500 epsilon=0.001
+    }
+
+    exit-confirmation-open-close {
+        spring damping-ratio=0.6 stiffness=500 epsilon=0.01
+    }
+
+    screenshot-ui-open {
+        duration-ms 200
+        curve "ease-out-quad"
+    }
+
+    overview-open-close {
+        spring damping-ratio=1.0 stiffness=800 epsilon=0.0001
+    }
+
+    recent-windows-close {
+        spring damping-ratio=1.0 stiffness=800 epsilon=0.001
+    }
+}
+
+recent-windows {
+    // off
+    debounce-ms 750
+
+    open-delay-ms 150
+
+    highlight {
+        active-color "#009999ff"
+        urgent-color "#ff9999ff"
+        padding 15
+        corner-radius 10
+    }
+
+    previews {
+        max-height 480
+        max-scale 0.5
+    }
+
+    binds {
+        Alt+Tab         { next-window; }
+        Alt+Shift+Tab   { previous-window; }
+    }
+}
