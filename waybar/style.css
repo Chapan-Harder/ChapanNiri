@@ -28,7 +28,6 @@ window#waybar {
     padding-bottom: 0px;
     padding-left: 20px;
     padding-right: 20px;
-    margin: 3.5 3.5px;
     margin-top: 0px;
     margin-bottom: 0px;
     border-radius: 50px 50px 0px 0px;
@@ -36,9 +35,9 @@ window#waybar {
 }
 
 #workspaces button {
-    padding: 0 6px;
+    padding: 0px 20px;
     margin: 0 1.5px;
-    min-width: 30px;
+    min-width: 0px;
 }
 
 #workspaces button.empty {
@@ -50,11 +49,7 @@ window#waybar {
     border-radius: 100px;
     background: alpha(#003030, 0.9);
     opacity: 1;
-    margin-top: 2px;
-    margin-bottom: 2px;
-    margin-left: 2px;
-    padding-right: 0px;
-    padding-left: 0px;
+    margin: 2px;
 }
 
 #workspaces button.active {
@@ -62,11 +57,7 @@ window#waybar {
     border-radius: 18px;
     background: rgba(0, 100, 0, 0.6);
     opacity: 1;
-    margin-top: 2px;
-    margin-bottom: 2px;
-    margin-left: 2px;
-    padding-right: 0px;
-    padding-left: 0px;
+    margin: 2px;
 }
 
 #pulseaudio {
@@ -84,7 +75,7 @@ window#waybar {
     padding-right: 15px;
     background-color: rgba(40, 40, 40, 0.6);
     border-radius: 50px 50px 1px 1px;
-    padding: 1 5rem;
+    padding: 1px 5rem;
 } 
 
 .modules-right {

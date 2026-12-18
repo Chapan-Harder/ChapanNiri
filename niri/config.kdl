@@ -7,6 +7,7 @@ spawn-at-startup "awww-daemon" "-n" "overlay"
 spawn-at-startup "xwayland-satellite"
 spawn-at-startup "waybar"
 spawn-at-startup "swaync"
+spawn-at-startup "./overview-glitch-watcher.sh"
 spawn-at-startup "pipewire"
 spawn-at-startup "/usr/libexec/gvfsd"
 spawn-at-startup "/usr/libexec/gvfsd-mtp"
@@ -302,7 +303,9 @@ binds {
     Shift+XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.01+"; }
     Shift+XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.01-"; }
 
-    Mod+O repeat=false { toggle-overview; }
+    // The overlay helper toggles the Overview, then draws a temporary
+    // top-layer digital-glitch transition over it.
+    Mod+O repeat=false { spawn-sh "/home/mohsenheidari/CODE/ChapanNiri/niri/overview-glitch"; }
     Mod+Shift+F { fullscreen-window; }
     Mod+Left  { focus-column-left; }
     Mod+Down  { focus-window-down; }
@@ -535,7 +538,8 @@ animations {
     }
 
     overview-open-close {
-        spring damping-ratio=1.0 stiffness=800 epsilon=0.0001
+        // Zoom immediately; the separate glitch overlay supplies the transition.
+        off
     }
 
     recent-windows-close {
